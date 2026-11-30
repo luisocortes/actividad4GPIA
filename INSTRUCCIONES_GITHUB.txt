@@ -1,0 +1,14 @@
+PUBLICACION DEL PROYECTO
+
+1. En GitHub, crea un repositorio nuevo. Elige Public o Private segun prefieras.
+2. No selecciones la opcion para agregar README, .gitignore ni licencia; deja el repositorio vacio.
+3. Descarga y descomprime este paquete.
+4. Abre la carpeta Repositorio_Act4_GPIA_LOCM.
+5. En esa carpeta, abre una terminal y ejecuta:
+   git init
+   git add .
+   git commit -m "Entrega actividad 4"
+6. En Windows, tambien puedes ejecutar publicar_github.bat y pegar la URL HTTPS del repositorio vacio.
+7. La primera vez, GitHub puede solicitar iniciar sesion o autorizar Git Credential Manager.
+
+El paquete no incluye README.md, conforme a la organizacion elegida para esta entrega.
