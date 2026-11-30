@@ -1,0 +1,3 @@
+Entorno de ejecución: Google Colab
+GPU: Tesla T4
+Dataset: 90 comentarios, 30 por clase

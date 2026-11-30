@@ -1,0 +1,4 @@
+﻿Modelo,Accuracy,Precision,Recall,F1-score,Latencia (ms),Parametros (M),Memoria GPU (MB),Licencia,Revision
+RoBERTuito,0.8444,0.8755,0.8444,0.8294,9.5817,108.791,423.7534,No especificada,a2cc0f67ebd705c55191e25a05ba23d885fcc09b
+XLM-RoBERTa,0.8444,0.8877,0.8444,0.8404,32.217,278.046,1070.0679,No especificada,f2f1202b1bde07342385c3f807f9c07cd8f5cf8
+BERT Multilingual,0.6889,0.7142,0.6889,0.6243,44.6062,167.3603,648.1084,MIT,8f6f4e3a8f70be4b65d3a4a8762b67d81cda240d
